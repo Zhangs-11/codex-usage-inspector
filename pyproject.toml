@@ -4,9 +4,40 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "codex-usage-inspector"
-version = "0.1.0"
+version = "0.2.0"
+description = "Inspect local Codex CLI token usage by day, model, project, and session"
+readme = "README.md"
+license = { text = "MIT" }
 requires-python = ">=3.11"
-description = "Inspect local Codex token usage by session, model, project and day"
+authors = [{ name = "Zhangs-11" }]
+keywords = [
+    "codex",
+    "openai",
+    "token",
+    "usage",
+    "cli",
+    "analytics",
+    "inspector",
+    "jsonl",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Utilities",
+]
+
+[project.urls]
+Homepage = "https://github.com/Zhangs-11/codex-usage-inspector"
+Repository = "https://github.com/Zhangs-11/codex-usage-inspector"
+Issues = "https://github.com/Zhangs-11/codex-usage-inspector/issues"
 
 [project.scripts]
 codex-usage-inspector = "codex_usage_inspector:main"
