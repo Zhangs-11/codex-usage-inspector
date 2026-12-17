@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codex-usage-inspector"
+version = "0.1.0"
+requires-python = ">=3.11"
+description = "Inspect local Codex token usage by session, model, project and day"
+
+[project.scripts]
+codex-usage-inspector = "codex_usage_inspector:main"
+
+[tool.setuptools]
+py-modules = ["codex_usage_inspector"]
