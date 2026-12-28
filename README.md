@@ -1,5 +1,7 @@
 # codex-usage-inspector
 
+[简体中文](README.md) | [English](README.en.md)
+
 > **Where did my Codex tokens go?**  
 > 轻量、零依赖、隐私优先的本地 Codex CLI Token 用量分析工具——在终端按**天、模型、项目或会话**统计 Token 消耗与缓存命中率。  
 > A zero-dependency, privacy-first Python CLI to inspect local Codex CLI token usage by **day, model, project, or session** directly in your terminal.
